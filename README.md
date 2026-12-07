@@ -6,4 +6,6 @@ J'apprends à modifier le code et envoyer ma modif au repository distant sur git
 Je crée une branche par feature. 
 
 Test. 
-Test 2. 
+Test 2.
+
+Test 3.  
